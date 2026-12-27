@@ -1,0 +1,6 @@
+<Project>
+	<PropertyGroup>
+		<UseWindowsForms>true</UseWindowsForms>
+		<EnableWindowsTargeting>true</EnableWindowsTargeting>
+	</PropertyGroup>
+</Project>
